@@ -19,6 +19,10 @@ Asistente de voz tipo Alexa, con funciones de agente, que se vincula al reloj JN
 
 ![Modelo 3D de las rejillas de audio de la carcasa del LNOX](../assets/img/lnox-rejilla-audio.png)
 
+## Del diseño a la realidad
+
+![LNOX v0: carcasa en 3D y carcasa PA12](../assets/img/lnox-3d-vs-real.jpg)
+
 ## Qué hace
 
 - Llamadas y mensajes por voz, a través del teléfono vinculado con la app.

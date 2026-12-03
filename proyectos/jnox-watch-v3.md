@@ -21,6 +21,10 @@ Reloj de muñeca con GPS propio, IMU, micrófono, vibrador y asistente de voz. E
 ![Placa del JNOX V3 armada, sin carcasa](../assets/img/v3-placa-armada.jpg)
 ![Modelo 3D de la carcasa del JNOX V3 en Inventor](../assets/img/v3-carcasa-pa12.png)
 
+## Del diseño a la realidad
+
+![JNOX Watch V3: carcasa en 3D y reloj en la muñeca](../assets/img/v3-3d-vs-real.jpg)
+
 ## Mi aporte
 
 - Diseño del esquemático y de la PCB de 2 capas: circuito de carga, regulación, planos de tierra y ruteo con anchos de pista según cada señal.

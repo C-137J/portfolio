@@ -25,6 +25,10 @@ Calculadora de ingeniería con pantalla y teclado táctiles de 54 teclas, microS
 ![Pantallas del módulo de control: PID, respuesta al escalón y Bode](../assets/img/sci-pantallas-control.png)
 ![Modelo 3D de la carcasa del SCI v0 en Inventor](../assets/img/sci-carcasa-piezas.png)
 
+## Del diseño a la realidad
+
+![JNOX SCI v0: carcasa en 3D y prototipo](../assets/img/sci-3d-vs-real.jpg)
+
 ## Mi aporte
 
 - Integración del hardware: con un solo V3, sus 11 GPIO libres alcanzan para las dos pantallas con táctil y la microSD, conservando los tres pulsadores.

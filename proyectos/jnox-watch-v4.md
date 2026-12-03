@@ -25,6 +25,12 @@ Reloj de muñeca con pantalla AMOLED táctil, GPS, IMU de 9 ejes, salida de audi
 ![Carcasa del JNOX Watch V4 en nylon PA12, impresa](../assets/img/v4-carcasa-pa12.jpg)
 ![Modelo 3D del JNOX Watch V4 en Inventor](../assets/img/v4-render.png)
 
+## Del diseño a la realidad
+
+![JNOX Watch V4: modelo 3D y carcasa PA12 fabricada](../assets/img/v4-3d-vs-real.jpg)
+
+![JNOX Watch V4: PCB en 3D y PCB fabricada](../assets/img/v4-pcb-3d-vs-real.jpg)
+
 ## Mi aporte
 
 - Diseño completo de la PCB de 4 capas: selección de componentes, esquemático, apilado, ruteo, antena, alimentación y carga.
