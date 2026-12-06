@@ -94,7 +94,7 @@ Mis dispositivos se agrupan en **JNOX TEC**, mi marca de dispositivos electróni
       <a href="proyectos/gripper-j.md"><img src="assets/img/gripper-j.jpg" alt="Gripper J con la J en su pantalla" height="220"></a><br>
       <b><a href="proyectos/gripper-j.md">Gripper J</a></b><br>
       Pinza para brazo SCARA con ESP32-C3, controlada desde el reloj. Curso Elementos de Máquinas en Sistemas Mecatrónicos.<br>
-      <sub><i>Construido · XpoSTEM PUCP 2026.</i></sub>
+      <sub><i>Construido · 1.er puesto en el concurso de grippers del curso (PUCP, 2026).</i></sub>
     </td>
     <td width="33%" valign="top" align="center">
       <a href="proyectos/seguidor-solar.md"><img src="assets/img/seguidor-solar.jpg" alt="Seguidor solar de dos ejes al sol" height="220"></a><br>

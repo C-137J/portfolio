@@ -6,7 +6,11 @@
 
 Pinza paralela de dos dedos que diseñé para el brazo SCARA del curso **Elementos de Máquinas en Sistemas Mecatrónicos (EDM)**, del 7.º ciclo de Ingeniería Mecatrónica en la PUCP. Lleva dentro su batería y su electrónica: se atornilla a la brida del brazo, sin cables que crucen las articulaciones, y se controla de forma inalámbrica desde mi reloj [JNOX Watch V3.5 Pro](jnox-watch-v35-pro.md).
 
-> **XpoSTEM PUCP:** el Gripper J se presenta en la XpoSTEM de la PUCP el sábado 5 de diciembre de 2026. Las fotos del evento se añadirán aquí.
+> **Primer puesto:** el Gripper J ganó el concurso de grippers del curso en la feria de proyectos de ingeniería de la PUCP (2026). La prueba consistía en ensamblar el gripper en el menor tiempo posible y demostrar que funciona: sujetar objetos, trasladarlos y soltarlos correctamente.
+
+<p align="center">
+  <img src="../assets/img/gripper-j-primer-puesto.jpg" alt="Premiación: Elementos de Máquinas, 1.er puesto" height="420">
+</p>
 
 ## Ficha
 
@@ -60,6 +64,6 @@ Pinza paralela de dos dedos que diseñé para el brazo SCARA del curso **Element
 
 ## Estado
 
-Construido y probado: control desde el reloj, movimiento con rampa y pantalla. Próximo paso: la presentación en la XpoSTEM PUCP.
+Construido y probado: control desde el reloj, movimiento con rampa y pantalla. Primer puesto en el concurso de grippers del curso, en la feria de proyectos de ingeniería de la PUCP (2026).
 
 [← Volver al portafolio](../README.md)
